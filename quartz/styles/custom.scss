@@ -1,0 +1,17 @@
+@use "./base.scss";
+
+// Miglioramento leggibilità per l'ebraico biblico vocalizzato (niqqud) nei tag <code>
+code {
+  font-family: "IBM Plex Mono", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
+  unicode-bidi: isolate;
+}
+
+// Tabelle sinottiche più leggibili su desktop e mobile
+table {
+  width: 100%;
+  font-size: 0.94rem;
+}
+
+th {
+  background-color: var(--highlight);
+}

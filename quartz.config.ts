@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "it-IT",
-    baseUrl: "tuo-utente.github.io/giudici",
+    baseUrl: "fraantoniotkalac.github.io/Giudici",
     ignorePatterns: [
       "private",
       "templates",
